@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter"
+      rel="stylesheet"
+    />
+    <title>TEAMPLATE</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Inter", sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 24px 24px;
+            position: sticky;
+            top: 0;
+            border-bottom: 1px solid #e0e0e0;
+            background-color: white;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        footer {
+            height: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f5f5f5;
+        }
+        .hero-section {
+            position: relative;
+            background-image: url("https://teamplatedev.github.io/iict-lecture/public/images/hero_bg.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            width: 100vw;
+            height: 700px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            z-index: 0;
+        }
+        .hero-section::before{
+            position: absolute;
+            inset: 0;
+            content: "";
+            background: linear-gradient(
+                to bottom,
+                rgba(0, 123, 255, 0.3),
+                rgba(0, 123, 255, 0.8)
+            );
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero-p {
+            font-size: 24px;
+            margin: 0;
+            z-index: 2;
+        }
+        .hero-h1 {
+            font-size: 120px;
+            margin: 0;
+            z-index: 2;
+        }
+        .about-section {
+            display: flex;
+            justify-content: center;
+            padding: 80px;
+        }
+        .about-content {
+            display: flex;
+            flex-direction: row;
+            width: 1140px;
+            justify-content: space-between;
+        }
+        .about-text {
+            width: 700px;
+            display: flex;
+            flex-direction: column;
+        }
+        .about-h6 {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 0;
+            color: blue;
+        }
+        .about-h2 {
+            font-size: 64px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        .about-p {
+            font-size: 20px;
+            margin: 0;
+            color: gray;
+        }
+        .business-section {
+            display: flex;
+            justify-content: center;
+            padding: 80px
+        }
+        .business-content {
+            display: flex;
+            text-align: center;
+            flex-direction: column;
+        }
+        .business-h3 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .business-p {
+            font-size: 16px;
+            margin-top: 0;
+            margin-bottom: 40px;
+            color: gray;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 1fr);
+            width: 100%;
+            max-width: 1140px;
+            gap: 32px;
+        }
+        .grid-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            padding: 32px;
+        }
+        .grid-item:hover {
+            transform: scale(1.03);
+            background-color: #f0f0f0;
+        }
+        .grid-icon {
+            background-color: skyblue;
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin: 16px;
+        }
+        .grid-h4 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .grid-p {
+            font-size: 16px;
+            color: gray;
+            margin-top: 0;
+            margin-bottom: 40px;
+        }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img 
+        src="https://teamplatedev.github.io/iict-lecture/public/images/teamplate.png"
+        width="224"
+        alt="logo"
+      />
+      <nav>
+        <ul>
+            <li><a href="/about">About</a></li>
+            <li><a href="/services"">Services</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="hero-p">From IT outsourcing development to IT business consulting</p>
+                <h1 class="hero-h1">TEAMPLATE</h1>
+            </div>
+        </section>
+        <section class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h6 class="about-h6">IT Specialized Company Based in Laos</h6>
+                    <h2 class="about-h2">We are a Laos-based IT startup aiming for the global market.</h2>
+                    <p class="about-p">We are targeting not only the local market in Laos but also
+                        neighboring southeast Asian countries and the Northeast Asian market, including South Korea.
+                    </p>
+                </div>
+                <img
+                    src="https://teamplatedev.github.io/iict-lecture/public/images/animation_0.gif" 
+                    alt="about0"
+                    width="400"
+                />
+            </div>
+        </section>
+        <section class="about-section">
+            <div class="about-content">
+                <img
+                    src="https://teamplatedev.github.io/iict-lecture/public/images/animation_1.gif" 
+                    alt="about0"
+                    width="400"
+                />
+                <div class="about-text">
+                    <h6 class="about-h6">Anything related to IT that our customers need and desire.</h6>
+                    <h2 class="about-h2">We can provide anything related to IT for our customers.</h2>
+                    <p class="about-p">We provide comprehensive outsourcing development services in the IT sector as well as consulting on IT business
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="about-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h6 class="about-h6">IT Specialized Company Based in Laos</h6>
+                    <h2 class="about-h2">We are a Laos-based IT startup aiming for the global market.</h2>
+                    <p class="about-p">We are targeting not only the local market in Laos but also
+                        neighboring southeast Asian countries and the Northeast Asian market, including South Korea.
+                    </p>
+                </div>
+                <img
+                    src="https://teamplatedev.github.io/iict-lecture/public/images/animation_2.gif" 
+                    alt="about0"
+                    width="400"
+                />
+            </div>
+        </section>
+        <section class="business-section">
+            <div class="business-content">
+                <h3 class="business-h3">What kind of business do we do?</h3>
+                <p class="business-p">We operate a highly diverse and extensive range of businesses in the IT sector.</p>
+                <div class="grid-container">
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img 
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img 
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img 
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img 
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img        
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                    <div class="grid-item">
+                        <div class="grid-icon">
+                            <img 
+                                src="https://teamplatedev.github.io/iict-lecture/public/images/icon_1.svg"
+                                alt="icon"
+                                width="38"
+                            />
+                        </div>
+                        <h4 class="grid-h4">Outsourcing Development</h4>
+                        <p class="grid-p">We develop and deliver websites, mobile apps, and more tailored to our customers' requests.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+       <p>© 2025 TEAMPLATE. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
